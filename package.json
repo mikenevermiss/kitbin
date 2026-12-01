@@ -1,0 +1,33 @@
+{
+  "name": "kitbin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free tools that run entirely in the browser. No uploads, no accounts, no tracking.",
+  "scripts": {
+    "dev": "node scripts/copy-worker.mjs && next dev",
+    "build": "node scripts/copy-worker.mjs && next build",
+    "preview": "node scripts/static-server.mjs",
+    "test": "tsx --test tests/logic.test.ts",
+    "test:e2e": "playwright test",
+    "worker": "node scripts/copy-worker.mjs",
+    "og": "node scripts/render-og.mjs"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "next": "^15.5.4",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

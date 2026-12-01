@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+tsconfig.tsbuildinfo
+playwright-report
+test-results
+blob-report
+.DS_Store
+*.log
+.env*
+public/pdf.worker.min.mjs
